@@ -19,5 +19,18 @@
 
 * Here a gif that shows how the game is played *
 
-- Picture of the implemented game design 
 # Lessons learned 
+
+- How to provide html and javascript files via a server
+- How to program javascript 
+- How to implement a live connection between a server and multiple clients via a web socket
+
+- How not to split the tasks between the server and client
+- I have learned that the server has to handle the entire game logic, so that the client only receives the information that is displayed in the browser. Simultaneously the client only sends back the bare minimum input of the user so that the entire game logic can be handled by the server
+
+
+
+
+
+
+
